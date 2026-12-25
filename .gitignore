@@ -1,0 +1,21 @@
+# Arduino build output
+build/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+
+# Local credentials/configuration
+secrets.h
+config.local.h
+credentials.h
+.env
+.env.*
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
